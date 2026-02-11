@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# PyCharm settings
+.idea/
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# Local settings
+*.log
